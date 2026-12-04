@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World Countries & Weather Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#top" class="brand">WorldAtlas API</a>
+            <ul class="nav-links">
+                <li><a href="#top">Home</a></li>
+                <li><a href="#search-area">Search</a></li>
+                <li><a href="#footer">Footer</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header id="top" class="hero">
+        <h1>World Countries & Capital Weather</h1>
+        <p>Browse all countries in the world or search by country name.</p>
+        <div id="search-area" class="search-box">
+            <input type="text" id="searchBox" placeholder="Search any country in the world...">
+            <button type="button" onclick="connect()">Search</button>
+            <button type="button" class="reset-btn" onclick="resetSearch()">Show All</button>
+        </div>
+    </header>
+
+    <main class="main-container">
+        <p id="statusMsg" class="status-msg"></p>
+        <div id="displayArea" class="grid-box"></div>
+    </main>
+
+    <div id="infoModal" class="modal-overlay">
+        <div class="modal-card">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <footer id="footer" class="footer">
+        <p>MIS 455 Web Application & Internet Assignment</p>
+        <p class="footer-note">World Country Data via CountriesNow API & Live Weather via Open-Meteo API</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
